@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Field Finder — All Positions</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;1,400&family=Barlow+Condensed:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body class="page-positions">
+
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">⚽ Soccer Player Position Finder</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="positions.html" class="active">Positions</a>
+    </div>
+  </nav>
+
+  <main class="positions-main">
+    <div class="positions-header">
+      <h1 class="section-title">ALL POSITIONS</h1>
+      <p>Every role on the field — from shot-stopper to striker.</p>
+    </div>
+
+    <div class="field-visual">
+      <div class="field-diagram">
+        <div class="field-zone zone-attack">
+          <span class="zone-label">ATTACK</span>
+          <div class="pos-dot" data-pos="ST" style="left:50%;top:15%">ST</div>
+          <div class="pos-dot" data-pos="SS" style="left:50%;top:38%">SS</div>
+          <div class="pos-dot" data-pos="RW" style="left:80%;top:20%">RW</div>
+          <div class="pos-dot" data-pos="LW" style="left:20%;top:20%">LW</div>
+        </div>
+        <div class="field-zone zone-mid">
+          <span class="zone-label">MIDFIELD</span>
+          <div class="pos-dot" data-pos="AM" style="left:50%;top:20%">AM</div>
+          <div class="pos-dot" data-pos="CM" style="left:50%;top:50%">CM</div>
+          <div class="pos-dot" data-pos="RM" style="left:82%;top:50%">RM</div>
+          <div class="pos-dot" data-pos="LM" style="left:18%;top:50%">LM</div>
+          <div class="pos-dot" data-pos="DM" style="left:50%;top:80%">DM</div>
+        </div>
+        <div class="field-zone zone-def">
+          <span class="zone-label">DEFENCE</span>
+          <div class="pos-dot" data-pos="RB" style="left:80%;top:30%">RB</div>
+          <div class="pos-dot" data-pos="CB" style="left:35%;top:50%">CB</div>
+          <div class="pos-dot" data-pos="CB2" style="left:65%;top:50%">CB</div>
+          <div class="pos-dot" data-pos="LB" style="left:20%;top:30%">LB</div>
+          <div class="pos-dot" data-pos="SW" style="left:50%;top:75%">SW</div>
+          <div class="pos-dot" data-pos="RWB" style="left:88%;top:50%">RWB</div>
+          <div class="pos-dot" data-pos="LWB" style="left:12%;top:50%">LWB</div>
+        </div>
+        <div class="field-zone zone-gk">
+          <div class="pos-dot" data-pos="GK" style="left:50%;top:50%">GK</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="positions-grid" id="positionsGrid">
+      <!-- Injected by JS -->
+    </div>
+
+    <div class="positions-cta">
+      <p>Ready to find your spot?</p>
+      <a href="quiz.html" class="btn-primary">TAKE THE QUIZ →</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Made for soccer players, by soccer players. &nbsp;⚽ &nbsp;Field Finder 2025</p>
+  </footer>
+
+  <script src="positions.js"></script>
+</body>
+</html>
